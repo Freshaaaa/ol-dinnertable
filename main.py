@@ -6,6 +6,11 @@ thing that starts an argument mid-meal. The turn ("and honestly, they're
 usually right") flips the accusation back on the cook, so both sides of the
 table have something to fight about. Fresh take (not pineapple/ketchup),
 recognisably true, lands out loud in one breath.
+
+Revision note: the first draft leaned on the salt-as-insult alone; the
+"usually right" twist was added so the line cuts both ways — the salter is
+rude AND the cook is implicated — which is what makes it an argument line
+rather than just a complaint. 135 chars, well inside the 180 gate.
 """
 import os
 
